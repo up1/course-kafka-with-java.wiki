@@ -18,6 +18,13 @@
 * [Kafka Topic Naming Conventions: Best Practices](https://medium.com/@kiranprabhu/kafka-topic-naming-conventions-best-practices-6b6b332769a3)
 * [Error Handling via Dead Letter Queue in Apache Kafka](https://kai-waehner.medium.com/error-handling-via-dead-letter-queue-in-apache-kafka-903794d7cf78)
 
+* Developer Confluent
+  * [Getting Started with Apache Kafka and Java](https://developer.confluent.io/get-started/java/)
+  * [How to Work with Apache Kafka in Your Spring Boot Application](https://www.confluent.io/blog/apache-kafka-spring-boot-application)
+  * [Spring for Apache Kafka – Beyond the Basics: Can Your Kafka Consumers Handle a Poison Pill?](https://www.confluent.io/blog/spring-kafka-can-your-kafka-consumers-handle-a-poison-pill/)
+  * [How to Use Schema Registry and Avro in Spring Boot Applications](https://www.confluent.io/blog/schema-registry-avro-in-spring-boot-application-tutorial/)
+
+
 * Slide
   * file:///Users/somkiat/Downloads/SpringOne2016-GaryRussell-SpringForApacheKafka.pdf
   * file:///Users/somkiat/Downloads/SpringOne2018-ViktorGamovGaryRussell-WalkinguptheSpringforApacheKafkaStack.pdf
